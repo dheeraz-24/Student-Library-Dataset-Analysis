@@ -1,0 +1,105 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -I -N 20 -T 0 -C 0.75 -D 0.05 -U 1.0 -M 0.08 -S -1.0 -c -1
+Relation:     library_final-weka.filters.unsupervised.attribute.Remove-R3-weka.filters.unsupervised.attribute.NumericToNominal-Rfirst-last
+Instances:    20000
+Attributes:   4
+              department
+              year
+              membership_status
+              late_return
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.08 (1600 instances)
+Minimum metric <confidence>: 0.75
+Number of cycles performed: 19
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 15
+
+Large Itemsets L(1):
+department=MBA 2713
+department=ECE 4338
+department=IT 2570
+department=CSE 2630
+department=MECH 2468
+department=CIVIL 2717
+department=EEE 2564
+year=1 5157
+year=2 5036
+year=3 5022
+year=4 4785
+membership_status=Active 15531
+membership_status=Suspended 4469
+late_return=No 10674
+late_return=Yes 9326
+
+Size of set of large itemsets L(2): 25
+
+Large Itemsets L(2):
+department=MBA membership_status=Active 2044
+department=ECE membership_status=Active 3321
+department=ECE late_return=No 2320
+department=ECE late_return=Yes 2018
+department=IT membership_status=Active 1974
+department=CSE membership_status=Active 1972
+department=MECH membership_status=Active 1982
+department=CIVIL membership_status=Active 2219
+department=EEE membership_status=Active 2019
+year=1 membership_status=Active 3999
+year=1 late_return=No 2796
+year=1 late_return=Yes 2361
+year=2 membership_status=Active 4016
+year=2 late_return=No 2673
+year=2 late_return=Yes 2363
+year=3 membership_status=Active 3759
+year=3 late_return=No 2643
+year=3 late_return=Yes 2379
+year=4 membership_status=Active 3757
+year=4 late_return=No 2562
+year=4 late_return=Yes 2223
+membership_status=Active late_return=No 8252
+membership_status=Active late_return=Yes 7279
+membership_status=Suspended late_return=No 2422
+membership_status=Suspended late_return=Yes 2047
+
+Size of set of large itemsets L(3): 9
+
+Large Itemsets L(3):
+department=ECE membership_status=Active late_return=No 1781
+year=1 membership_status=Active late_return=No 2152
+year=1 membership_status=Active late_return=Yes 1847
+year=2 membership_status=Active late_return=No 2126
+year=2 membership_status=Active late_return=Yes 1890
+year=3 membership_status=Active late_return=No 1970
+year=3 membership_status=Active late_return=Yes 1789
+year=4 membership_status=Active late_return=No 2004
+year=4 membership_status=Active late_return=Yes 1753
+
+Best rules found:
+
+ 1. department=CIVIL 2717 ==> membership_status=Active 2219    <conf:(0.82)> lift:(1.05) lev:(0.01) [109] conv:(1.22)
+ 2. department=MECH 2468 ==> membership_status=Active 1982    <conf:(0.8)> lift:(1.03) lev:(0) [65] conv:(1.13)
+ 3. year=2 late_return=Yes 2363 ==> membership_status=Active 1890    <conf:(0.8)> lift:(1.03) lev:(0) [55] conv:(1.11)
+ 4. year=2 5036 ==> membership_status=Active 4016    <conf:(0.8)> lift:(1.03) lev:(0.01) [105] conv:(1.1)
+ 5. year=2 late_return=No 2673 ==> membership_status=Active 2126    <conf:(0.8)> lift:(1.02) lev:(0) [50] conv:(1.09)
+ 6. year=4 late_return=Yes 2223 ==> membership_status=Active 1753    <conf:(0.79)> lift:(1.02) lev:(0) [26] conv:(1.05)
+ 7. department=EEE 2564 ==> membership_status=Active 2019    <conf:(0.79)> lift:(1.01) lev:(0) [27] conv:(1.05)
+ 8. year=4 4785 ==> membership_status=Active 3757    <conf:(0.79)> lift:(1.01) lev:(0) [41] conv:(1.04)
+ 9. year=1 late_return=Yes 2361 ==> membership_status=Active 1847    <conf:(0.78)> lift:(1.01) lev:(0) [13] conv:(1.02)
+10. year=4 late_return=No 2562 ==> membership_status=Active 2004    <conf:(0.78)> lift:(1.01) lev:(0) [14] conv:(1.02)
+11. late_return=Yes 9326 ==> membership_status=Active 7279    <conf:(0.78)> lift:(1.01) lev:(0) [36] conv:(1.02)
+12. year=1 5157 ==> membership_status=Active 3999    <conf:(0.78)> lift:(1) lev:(-0) [-5] conv:(0.99)
+13. late_return=No 10674 ==> membership_status=Active 8252    <conf:(0.77)> lift:(1) lev:(-0) [-36] conv:(0.98)
+14. year=1 late_return=No 2796 ==> membership_status=Active 2152    <conf:(0.77)> lift:(0.99) lev:(-0) [-19] conv:(0.97)
+15. department=IT 2570 ==> membership_status=Active 1974    <conf:(0.77)> lift:(0.99) lev:(-0) [-21] conv:(0.96)
+16. department=ECE late_return=No 2320 ==> membership_status=Active 1781    <conf:(0.77)> lift:(0.99) lev:(-0) [-20] conv:(0.96)
+17. department=ECE 4338 ==> membership_status=Active 3321    <conf:(0.77)> lift:(0.99) lev:(-0) [-47] conv:(0.95)
+18. department=MBA 2713 ==> membership_status=Active 2044    <conf:(0.75)> lift:(0.97) lev:(-0) [-62] conv:(0.9)
+19. year=3 late_return=Yes 2379 ==> membership_status=Active 1789    <conf:(0.75)> lift:(0.97) lev:(-0) [-58] conv:(0.9)
+
